@@ -4,7 +4,9 @@ A Christmas platform game. Jakub runs, jumps and fires his foam blaster at slugs
 
 ## Play
 
-Open `index.html` in a browser. There is nothing to install or build.
+**[▶ Click to play](https://synapse303.github.io/jakub-christmas-slugs/)** on a phone or computer.
+
+To play offline, download `index.html` and open it in a browser. There is nothing to install or build.
 
 | Action | Keyboard | Phone |
 | --- | --- | --- |
