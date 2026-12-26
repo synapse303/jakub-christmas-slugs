@@ -20,6 +20,9 @@ To play offline, download `index.html` and open it in a browser. There is nothin
 1. The living room: Baron Von Slime
 2. The snowy garden: Pudding Slug
 3. The sweet factory: King Slug
+4. Megalodon Bay: Turbo Slug, who lives inside a giant megalodon and has a speed attack
+5. The midnight rooftops: Sleigh Slug
+6. The slug moon: Astro Slug, with low gravity
 
 ## Chip power-ups
 
@@ -36,6 +39,7 @@ Everything is in `index.html`: plain JavaScript drawn on a canvas, with sound fr
 - **Level layouts:** the `S` object holds each section as a text map, with a key to the symbols above it. Every row in a section must be the same length.
 - **Level order, boss names and boss health:** the `LV` array.
 - **Player hearts, speed and jump:** `load()` sets the starting hearts, and `step()` holds the movement.
+- **What the slugs say:** the `SAY` object. Lines appear in speech bubbles and are read aloud if the device has a voice.
 - **Boss behaviour:** the `boss()` function.
 
 Progress and best scores are saved in the browser's local storage.
