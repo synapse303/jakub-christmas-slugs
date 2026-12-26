@@ -6,7 +6,9 @@ A Christmas platform game. Jakub runs, jumps and fires his foam blaster at slugs
 
 **[▶ Click to play](https://synapse303.github.io/jakub-christmas-slugs/)** on a phone or computer.
 
-To play offline, download `index.html` and open it in a browser. There is nothing to install or build.
+**[Download the Android app](https://github.com/synapse303/jakub-christmas-slugs/raw/main/JakubSlugs.apk)** for a tablet or phone (Android 7 or later). It works offline. Open the downloaded file and, if asked, allow your browser to install unknown apps.
+
+To play offline on a computer, download `index.html` and open it in a browser. There is nothing to install or build.
 
 | Action | Keyboard | Phone |
 | --- | --- | --- |
@@ -43,3 +45,7 @@ Everything is in `index.html`: plain JavaScript drawn on a canvas, with sound fr
 - **Boss behaviour:** the `boss()` function.
 
 Progress and best scores are saved in the browser's local storage.
+
+## Building the Android app
+
+`android/` holds a small app that shows `index.html` full screen, with no internet permission. `android/build.sh` builds and signs `JakubSlugs.apk`; its first lines list what it needs. Raise `VERSION` for each release and sign with the same key, or the update won't install over the old app. The key is not in this repo.
